@@ -8,6 +8,12 @@ Smelt Rotten Flesh into Bones.
 
 ## Items
 
+### Makeshift Bed
+Crafting Table - 5 Planks, 1 Hay Bale -> 1 Yellow Bed  
+---  - Air  
+PHP  P Planks  
+PPP  H Hay Bale
+
 ### Carbon
 Crafting Table - 1 Cobblestone, 6 Coal -> 54 Carbon  
 -S-  - Air  
