@@ -15,7 +15,7 @@ CCC  S CobbleStone
 CCC  C Coal  
 
 ### Steel
-Crafting Table - 5 Iron Nugget, 4 Carbon -> 1 Steel
+Crafting Table - 5 Iron Nugget, 4 Carbon -> 1 Steel  
 ICI  I Iron Nugget  
 CIC  C Carbon  
 ICI
