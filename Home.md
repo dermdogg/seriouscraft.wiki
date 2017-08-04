@@ -1,10 +1,11 @@
 # Welcome to the SERiOUSCRAFT wiki!
 
 ## Vanilla Tweaks
-Craft strings from wool.  
-Craft a bed from planks and hay.  
-Smelt Rotten Flesh into Bones.  
-
+- craft Strings from Wool.  
+- smelt Rotten Flesh into Bones.  
+- craft a Bed from Planks and Hay.  
+- craft a Saddle from a Lead and Leather.
+- craft Horse Armor from Leads, Iron/Gold/Diamond Blocks and Leather
 
 ## Items
 
