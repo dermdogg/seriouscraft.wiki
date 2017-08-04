@@ -1,4 +1,4 @@
 ## Vanilla Tweaks
 
 ### Strings from Wool
-![](http://imgur.com/D676rTh)
+![](http://i.imgur.com/D676rTh.png)
