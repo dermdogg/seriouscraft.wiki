@@ -35,3 +35,45 @@ TODO
 
 ### Slimeball
 ![](http://i.imgur.com/B4SBkWT.png)
+
+
+## Mod Recipes
+
+### Carbon  
+![](http://i.imgur.com/cqX90HC.png)  
+Crafting Table - 1 Cobblestone, 6 Coal -> 54 Carbon  
+-S-  - Air  
+CCC  S CobbleStone  
+CCC  C Coal  
+
+### Steel  
+![](http://i.imgur.com/lSjHecY.png)
+Crafting Table - 5 Iron Nuggets, 4 Carbon -> 1 Steel  
+ICI  I Iron Nugget  
+CIC  C Carbon  
+ICI
+
+### Steel Ingot  
+![](http://i.imgur.com/qzajvE9.png)  
+Furnace - 1 Steel -> 1 Steel Ingot
+
+### Alternative Bucket
+![](http://i.imgur.com/KBky2kw.png)
+
+### Alternative Rails
+![](http://i.imgur.com/Wm7fc26.png)
+
+### Seed Bags
+TODO
+
+### Diorite Dust
+![](http://i.imgur.com/6NHN54e.png)
+
+### Acid
+![](http://i.imgur.com/BeKdm5R.png)
+
+### Sulphur
+![](http://i.imgur.com/a7zhhwc.png)
+
+### Gunpowder from Sulphur
+![](http://i.imgur.com/urEVp9O.png)
