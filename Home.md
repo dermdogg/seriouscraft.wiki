@@ -29,7 +29,7 @@ Sulphur is the product of a complex crafting process and can be combined with Co
 
 ## Plans
 
-- better bonemeal
+- 3x3 bonemeal
 - a custom crop
 - balanced teleports for short and long range
 - a rifle
