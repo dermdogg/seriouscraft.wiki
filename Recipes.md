@@ -16,10 +16,10 @@ PPP   H  = Hay Bale
 
 ### Saddle
 ![](http://i.imgur.com/GI9ohvn.png)  
-Crafting Table - 1 Lead, 3 Leather -> 1 Saddle
-D--   D = Lead
+Crafting Table - 1 Lead, 3 Leather -> 1 Saddle  
+D--   D = Lead  
 LLL   - =  Air  
----   L = Leather
+---   L = Leather  
 
 ### Iron Horse Armor
 ![](http://i.imgur.com/Wx6FPgy.png)
@@ -42,15 +42,15 @@ TODO
 ### Carbon  
 ![](http://i.imgur.com/cqX90HC.png)  
 Crafting Table - 1 Cobblestone, 6 Coal -> 54 Carbon  
--S-  - Air  
-CCC  S CobbleStone  
-CCC  C Coal  
+-S-   - = Air  
+CCC   S = CobbleStone  
+CCC   C = Coal  
 
 ### Steel  
 ![](http://i.imgur.com/lSjHecY.png)  
 Crafting Table - 5 Iron Nuggets, 4 Carbon -> 1 Steel  
-ICI  I Iron Nugget  
-CIC  C Carbon  
+ICI   I = Iron Nugget  
+CIC   C = Carbon  
 ICI
 
 ### Steel Ingot  
