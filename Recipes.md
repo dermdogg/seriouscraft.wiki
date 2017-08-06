@@ -5,7 +5,7 @@
 shapeless - 1 Wool Block of any color -> 4 Strings
 
 ### Bone from Rotten Flesh
-TODO
+![](http://i.imgur.com/zOifm8O.png)
 
 ### Makeshift Bed
 ![](http://i.imgur.com/doLTO2T.png)  
@@ -25,7 +25,7 @@ LLL   - =  Air
 ![](http://i.imgur.com/Wx6FPgy.png)
 
 ### Golden Horse Armor
-TODO
+![](http://i.imgur.com/dFc21OV.png)
 
 ### Diamond Horse Armor
 ![](http://i.imgur.com/5spJXDE.png)
@@ -33,11 +33,26 @@ TODO
 ### Nametag
 ![](http://i.imgur.com/zZSI4AX.png)
 
-### Slimeball
-![](http://i.imgur.com/B4SBkWT.png)
+
+## Seed related
+
+### Beetroot Seed Bag
+![](http://i.imgur.com/wfDU96Q.png)
+
+### Carrot Seed Bag
+![](http://i.imgur.com/22GblMM.png)
+
+### Potato Seed Bag
+![](http://i.imgur.com/TwlpgFI.png)
+
+### Wheat Seed Bag
+![](http://i.imgur.com/2s6Nezc.png)
+
+### Netherwart Seed Bag
+![](http://i.imgur.com/wSgyQny.png)
 
 
-## Mod Recipes
+## Steel related
 
 ### Carbon  
 ![](http://i.imgur.com/cqX90HC.png)  
@@ -63,8 +78,8 @@ Furnace - 1 Steel -> 1 Steel Ingot
 ### Alternative Rails
 ![](http://i.imgur.com/Wm7fc26.png)
 
-### Seed Bags
-TODO
+
+## Sulphur related
 
 ### Diorite Dust
 ![](http://i.imgur.com/6NHN54e.png)
@@ -77,3 +92,14 @@ TODO
 
 ### Gunpowder from Sulphur
 ![](http://i.imgur.com/urEVp9O.png)
+
+
+## Mucus related
+
+### Andesite Dust
+
+### Base
+
+### Mucus
+
+### Slimeball from Mucus
