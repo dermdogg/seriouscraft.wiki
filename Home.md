@@ -28,6 +28,7 @@ The process to create Mucus is very much like that for sulphur and it can be use
 
 ## Plans
 - 3x3 bonemeal
-- a custom crop
-- balanced teleports for short and long range
 - a rifle
+- balanced teleports for short and long range
+- a custom crop
+
