@@ -134,7 +134,7 @@ Crafting Table - 1 Granite, 6 Diorite -> 8 Diorite Dust
 `DDD | D = Diorite`  
 
 ### Acid
-![](http://i.imgur.com/BeKdm5R.png)  
+![](http://i.imgur.com/5y0wIa7.png)  
 Brewing Stand - 1 Apple, 3 Water Bottles -> 3 Acid  
 
 ### Sulphur
@@ -153,10 +153,26 @@ Crafting Table - 1 Granite, 6 Diorite -> 8 Diorite Dust
 
 ## Mucus related
 
-### Andesite Dust
+### Andesite Dust  
+![](http://i.imgur.com/T55GafO.png)  
+Crafting Table - 1 Granite, 6 Andesite -> 8 Andesite Dust  
+`-G- | - = Air`  
+`AAA | G = Granite`  
+`AAA | A = Andesite`  
 
-### Base
+### Base  
+![](http://i.imgur.com/5ThtEIf.png)  
 
-### Mucus
+### Mucus  
+![](http://i.imgur.com/OrVidQk.png)
+Crafting Table - 1 Base, 8 Andesite Dust -> 1 Mucus  
+`AAA | A = Andesite Dust`  
+`ABA | B = Base`  
+`AAA | `  
 
-### Slimeball from Mucus
+### Slimeball from Mucus  
+![](http://i.imgur.com/VMKUdjv.png)
+Crafting Table - 1 Granite, 6 Diorite -> 8 Diorite Dust  
+`SMS | S = Sugar`  
+`SWS | M = Mucus`  
+`MSM | w = Water Bucket`  
