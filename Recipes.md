@@ -11,31 +11,31 @@ Furnace - 1 Rotten Flesh -> 1 Bone
 ### Makeshift Bed
 ![](http://i.imgur.com/doLTO2T.png)
 Crafting Table - 5 Planks, 1 Hay Bale -> 1 Yellow Bed  
----   - =  Air  
-PHP   P = Planks  
-PPP   H  = Hay Bale  
+`---   - =  Air  `
+`PHP   P = Planks  `
+`PPP   H  = Hay Bale  `
 
 
 ### Saddle
 ![](http://i.imgur.com/GI9ohvn.png)  
 Crafting Table - 1 Lead, 3 Leather -> 1 Saddle  
-D--   D = Lead  
-LLL   - =  Air  
----   L = Leather  
+`D--   D = Lead  `
+`LLL   - =  Air  `
+`---   L = Leather  `
 
 ### Iron Horse Armor
 ![](http://i.imgur.com/Wx6FPgy.png)  
 Crafting Table - 1 Lead, 3 Iron Block, 3 Leather -> 1 Iron Horse Armor  
-D--   D = Lead, L = Leather  
-III   - =  Air  
-LLL   I = Iron Block  
+`D--   D = Lead, L = Leather  `
+`III   - =  Air  `
+`LLL   I = Iron Block  `
 
 ### Golden Horse Armor
 ![](http://i.imgur.com/dFc21OV.png)  
 Crafting Table - 1 Lead, 3 Gold Block, 3 Leather -> 1 Golden Horse Armor  
-D--   D = Lead, L = Leather  
-GGG   - =  Air  
-LLL   G = Gold Block  
+`D--   D = Lead, L = Leather  `
+`GGG   - =  Air  `
+`LLL   G = Gold Block  `
 
 ### Diamond Horse Armor
 ![](http://i.imgur.com/5spJXDE.png)  
