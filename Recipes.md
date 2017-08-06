@@ -8,10 +8,11 @@ shapeless - 1 Wool Block of any color -> 4 Strings
 ![](http://i.imgur.com/zOifm8O.png)
 
 ### Makeshift Bed
-|![](http://i.imgur.com/doLTO2T.png)|---   - =  Air  
-PHP   P = Planks  
-PPP   H  = Hay Bale|  
+|![](http://i.imgur.com/doLTO2T.png)
 Crafting Table - 5 Planks, 1 Hay Bale -> 1 Yellow Bed  
+---   - =  Air  
+PHP   P = Planks  
+PPP   H  = Hay Bale  
 
 
 ### Saddle
