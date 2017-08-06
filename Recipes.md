@@ -162,6 +162,7 @@ Crafting Table - 1 Granite, 6 Andesite -> 8 Andesite Dust
 
 ### Base  
 ![](http://i.imgur.com/5ThtEIf.png)  
+Brewing Stand - 1 Bonemeal, 3 Water Bottles -> 3 Base
 
 ### Mucus  
 ![](http://i.imgur.com/OrVidQk.png)
