@@ -173,7 +173,7 @@ Crafting Table - 1 Base, 8 Andesite Dust -> 1 Mucus
 
 ### Slimeball from Mucus  
 ![](http://i.imgur.com/VMKUdjv.png)
-Crafting Table - 1 Granite, 6 Diorite -> 8 Diorite Dust  
+Crafting Table - 5 Sugar, 3 Mucus, 1 Water -> 3 Slime Balls  
 `SMS | S = Sugar`  
 `SWS | M = Mucus`  
 `MSM | w = Water Bucket`  
