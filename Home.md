@@ -23,7 +23,7 @@ Steel offers a cheap alternative to Iron and is basically crafted from Coal and 
 Sulphur is the product of a complex crafting process and can be combined with Coal and Flint into Gunpowder. The first step to obtain Sulphur is to grind Diorite into Diorite Dust while preparing Acid. This is done at the Brewing Stand with Apples and Water Bottles. The last step is to combine Diorite Dust and Acid into Sulphur.
 
 ### Mucus
-The process to create Mucus is very much like that for sulphur and it can be used alongside Whater and Sugar to craft Slimeballs. Grind Andesite into Andesite Dust, brew Base from Bonemeal and Water Bottles and combine Andesite Dust with Base.
+The process to create Mucus is very much like that for sulphur and it can be used alongside Water and Sugar to craft Slimeballs. Grind Andesite into Andesite Dust, brew Base from Bonemeal and Water Bottles and combine Andesite Dust with Base.
 
 
 ## Plans
